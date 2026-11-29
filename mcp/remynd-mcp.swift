@@ -1344,7 +1344,7 @@ let tools: [Tool] = [
          Frames come from a ±window around `at` (default 30 seconds, 2 frames). Pass `app` to keep to \
          the application in question when several were on screen. Nothing is written to the user's \
          history; apps the user excluded from agent access are never shown. Recordings older than \
-         the current hour are encrypted and need the ReMynd app to be running. A frame is the raw \
+         the current hour need the ReMynd app to be running. A frame is the raw \
          screen: unlike text results, secrets visible in it are not redacted, so don't read \
          passwords or keys out of a frame back to the user.
          """,

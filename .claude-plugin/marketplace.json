@@ -9,7 +9,7 @@
     {
       "name": "remynd",
       "source": "./plugins/remynd",
-      "description": "Always-on personal context from your ReMynd screen history, plus the /remynd skill for searching everything you've seen.",
+      "description": "Always-on personal context from your ReMynd screen history, plus the /remynd skill for searching your ReMynd screen history.",
       "category": "productivity",
       "strict": false
     }

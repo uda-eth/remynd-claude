@@ -94,7 +94,7 @@ The same retrieval your agent uses, available to you directly:
 ```
 remynd now                     what you're doing right now
 remynd recent 60               digest of the last 60 minutes
-remynd search "stripe webhook" full-text search everything you've seen
+remynd search "stripe webhook" full-text search of your screen history
 remynd day 2026-08-13          reconstruct a day
 remynd apps 7                  where your time actually went
 remynd text "13:30" "13:45"    verbatim screen text from a stretch of time

@@ -5,7 +5,7 @@ and it answers from your own screen history.
 
 ## Before you start
 
-- macOS 14 or later
+- macOS 15 or later
 - ReMynd installed and **recording for at least a few hours** — a fresh install
   connects fine but has nothing to remember yet
 - Claude Desktop (best supported today), and/or Claude Code, Cursor, Gemini CLI, Codex
@@ -34,8 +34,8 @@ Recordings are never touched. To pause instead, set `enabled=0` in `~/.remynd-sy
 
 ## What gets sent
 
-Your activity goes to **your own assistant, as part of your own requests, and nowhere
-else** — no ReMynd server sees it, and the database is opened read-only.
+Your activity **goes to the agent you connect, and that agent's model provider receives it under
+your account**; the database is opened read-only.
 
 Screen text is included, not just app names; that is what makes it useful.
 Credential-shaped text (keys, tokens, `password=`, card numbers) is stripped first.
