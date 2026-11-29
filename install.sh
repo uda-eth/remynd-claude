@@ -422,9 +422,9 @@ fi
 echo
 say "Done."
 [ "$WANT_CLAUDE" -eq 1 ] && echo "    Claude Code: start a new session (or /clear) — your context loads automatically."
-[ "$WANT_CODEX" -eq 1 ]  && echo "    Codex: start a new session — it will know to use the remynd command."
+[ "$WANT_CODEX" -eq 1 ]  && echo "    Codex: start a new session. It will know to use the remynd command."
 echo "    Anywhere:    remynd search \"something you saw\""
 echo
-echo "    Everything is read-only and local. Turn it off any time with:"
+echo "    It reads your history read-only. Turn it off any time with:"
 echo "      $SYNC_DIR/config  →  enabled=0"
 echo "    Or remove it entirely:  bash <(curl -fsSL $REPO_RAW/install.sh) --uninstall"

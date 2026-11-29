@@ -223,7 +223,7 @@ func hlsKey(chunkName: String) -> [UInt8]? {
     if let k = hlsKeyCache[chunkName] { return k }
     let ports = hlsKeyPort.map { [$0] } ?? discoverRemyndPorts()
     if ports.isEmpty {
-        hlsKeyFailure = "ReMynd is not running — older recordings are encrypted and only the app can unlock them"
+        hlsKeyFailure = "ReMynd is not running. Recordings older than the current hour need the ReMynd app running."
         return nil
     }
     let path = "/\(chunkName)/_segs_/enc.key"

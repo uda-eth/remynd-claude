@@ -1,6 +1,6 @@
 ---
 name: remynd
-description: Search and reconstruct the user's own screen history — what THEY did, saw, read, or worked on. Use for "what was I doing on <date>", "find that thing I saw", "who is X", "what is that project/app/site", "how much time did I spend on Y", or any question whose answer lives in their past activity rather than in this repo. Backed by ReMynd's local OCR timeline of every recorded screen frame. Read-only.
+description: Search and reconstruct the user's own screen history: what THEY did, saw, read, or worked on. Use for "what was I doing on <date>", "find that thing I saw", "who is X", "what is that project/app/site", "how much time did I spend on Y", or any question whose answer lives in their past activity rather than in this repo. Backed by ReMynd's local OCR timeline of every recorded screen frame. Read-only.
 ---
 
 # ReMynd — the user's own screen history
