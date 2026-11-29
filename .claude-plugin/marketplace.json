@@ -2,7 +2,7 @@
   "name": "remynd",
   "owner": { "name": "Move 37", "url": "https://remyndai.com" },
   "metadata": {
-    "description": "ReMynd — your own screen history, wired into your coding agent",
+    "description": "ReMynd: your own screen history, wired into your coding agent",
     "version": "1.0.0"
   },
   "plugins": [
