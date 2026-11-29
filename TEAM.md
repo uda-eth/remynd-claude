@@ -52,7 +52,7 @@ To hold something back, add app names or domains to `sync_exclude` in the config
 - **ChatGPT** needs two things: a public endpoint (`remynd-remote start` publishes one through
   a Cloudflare tunnel and prints a URL; requires `cloudflared`) **and a ChatGPT plan
   with custom connectors**. ChatGPT custom connectors depend on your ChatGPT plan. Check OpenAI's
-  current plan details. The server side is done and verified against ChatGPT's contract.
+  current plan details. The server provides the `search` and `fetch` tools ChatGPT's connector contract expects, and tests/mcp-conformance.sh checks them locally.
 - **The in-app setup button** is built but not shipped (open PR), so use the command above.
 - **If ReMynd itself will not launch**, there is an open production crash on startup
   (`SandboxCustomAppBridge.listCalls`) unrelated to this. Flag it rather than fighting it.
